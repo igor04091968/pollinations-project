@@ -1,0 +1,24 @@
+{
+  "name": "ats-pollinations-integration",
+  "version": "1.0.0",
+  "description": "ATS Project with Pollinations AI integration using registered account igor04091968",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "gen:image": "node src/generate-image.js",
+    "gen:text": "node src/generate-text.js",
+    "gen:audio": "node src/generate-audio.js",
+    "pollinations:status": "polli auth status",
+    "pollinations:models": "polli models"
+  },
+  "keywords": ["pollinations", "ats", "ai", "image-generation"],
+  "author": "igor04091968",
+  "license": "MIT",
+  "dependencies": {
+    "pollinations": "^2.0.1",
+    "@pollinations_ai/cli": "^0.1.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

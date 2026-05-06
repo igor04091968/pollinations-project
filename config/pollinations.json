@@ -1,0 +1,18 @@
+{
+  "apiKey": "sk_1stkYk10HRAK7KIvlXKFsXGmGsoVXM6j",
+  "baseUrl": "https://gen.pollinations.ai",
+  "username": "igor04091968",
+  "pollenBalance": 500,
+  "keyType": "secret",
+  "models": {
+    "image": ["flux", "gptimage", "zimage", "wan-image", "klein"],
+    "text": ["openai", "claude", "gemini", "llama"],
+    "audio": ["tts-1", "elevenlabs"],
+    "video": ["ltx-2", "seedance"]
+  },
+  "defaults": {
+    "imageModel": "flux",
+    "textModel": "openai",
+    "audioVoice": "nova"
+  }
+}
